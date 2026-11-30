@@ -4,4 +4,5 @@ Graphics for the gravitational wave observations in the era of third generation 
 
 Structure:
 
-- masses_in_graveyard: Plots and the *py script to produce the plot. Feel free to re-use/tweak. 
+- masses_in_graveyard: Plots and the *py script to produce the plot. Feel free to re-use/tweak.
+- matched_filter_animation: Animation to slide template over the data and compute the SNR.
