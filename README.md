@@ -1,6 +1,6 @@
 # sim3g
 
-Graphics for the gravitational wave 
+Graphics for gravitational waves
 
 Structure:
 
