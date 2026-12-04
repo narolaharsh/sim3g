@@ -1,6 +1,6 @@
 # sim3g
 
-Graphics for the gravitational wave observations in the era of third generation detectors. 
+Graphics for the gravitational wave 
 
 Structure:
 
